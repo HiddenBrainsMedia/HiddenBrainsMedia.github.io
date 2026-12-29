@@ -20,7 +20,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: December 14, 2026</p>
+    <p class="updated">Effective date: December 28, 2026</p>
 
     <p>JARVIS (the "App") is a private desktop application that runs on its owner's own
        computer. This policy explains what information the App uses and how it is handled.</p>
@@ -28,33 +28,47 @@
     <h2>1. Information the App uses</h2>
     <ul>
       <li><strong>Account authorization keys.</strong> When the account owner connects
-          YouTube or TikTok, the platform gives the App access tokens that allow it to
-          upload videos. These are stored only on the owner's computer.</li>
+          YouTube or TikTok, the platform gives the App access tokens for the
+          permissions listed in section 2. These are stored only on the owner's computer.</li>
       <li><strong>Basic TikTok profile information</strong> (an account identifier and
           display name, through the <code>user.info.basic</code> permission), used only to
           confirm which account is connected.</li>
       <li><strong>The owner's own videos and their titles, descriptions and tags</strong>,
-          which are sent to the platform the owner chooses when they approve a post.</li>
+          which are sent to YouTube on the schedule the owner has set, and to the owner's
+          TikTok drafts.</li>
+      <li><strong>The owner's own YouTube channel information and statistics</strong>, such as
+          the channel name, video details, views, likes, shares, watch time, audience
+          retention and estimated earnings.</li>
     </ul>
 
     <h2>2. Permissions requested</h2>
     <ul>
-      <li>YouTube: <code>youtube.upload</code>, to upload videos to the owner's channel.</li>
+      <li>YouTube <code>youtube.upload</code>: to upload and schedule videos on the owner's
+          channel.</li>
+      <li>YouTube <code>youtube</code>: to update the descriptions of the owner's own videos,
+          for example to add credits. Google's wording for this permission is broader
+          ("manage your YouTube account"), but the App does not use it to delete videos.</li>
+      <li>YouTube <code>youtube.readonly</code> and <code>yt-analytics.readonly</code>: to read
+          the owner's channel details and video statistics.</li>
+      <li>YouTube <code>yt-analytics-monetary.readonly</code>: to show the owner their own
+          estimated YouTube earnings.</li>
       <li>TikTok: <code>user.info.basic</code> and <code>video.upload</code>, to send videos
           to the owner's TikTok drafts.</li>
     </ul>
-    <p>The App does not request access to messages, comments, followers, contacts,
-       analytics, or the ability to delete content.</p>
+    <p>The App does not read messages, comments or contacts, and does not delete content
+       from the owner's accounts.</p>
 
     <h2>3. How information is used</h2>
-    <p>Information is used only to upload videos that the account owner has approved. The
-       App does not collect information from anyone other than its owner, does not track
-       viewers, and does not use data for advertising.</p>
+    <p>Information is used only to publish the owner's videos, keep their descriptions up to
+       date, show the owner how their channel is doing, and learn which videos work well so
+       that future ones can be better. Statistics are totals for the owner's own videos and do
+       not identify individual viewers. The App does not collect information from anyone other
+       than its owner, does not track viewers, and does not use data for advertising.</p>
 
     <h2>4. Sharing</h2>
-    <p>The App does not sell, rent or share information with anyone. Data is sent only to
-       the platform the owner chooses (YouTube or TikTok), and only when they approve a
-       post. Those platforms handle data under their own policies: the
+    <p>The App does not sell, rent or share information with anyone. The owner's videos
+       and their details are sent only to the platforms the owner has connected (YouTube and
+       TikTok). Those platforms handle data under their own policies: the
        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the
        <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.
        YouTube features are provided through the
@@ -62,17 +76,17 @@
 
     <h2>5. Storage and security</h2>
     <p>Access tokens are stored locally on the owner's computer and are never published or
-       sent anywhere other than the platform that issued them. The App has no servers and
-       no database of its own.</p>
+       sent anywhere other than the platform that issued them. Channel statistics are also
+       stored only on the owner's computer. The App has no servers of its own.</p>
 
     <h2>6. Retention and deletion</h2>
-    <p>Tokens are kept until the owner disconnects the App. To remove access and delete the
-       stored data:</p>
+    <p>Tokens and saved statistics are kept on the owner's computer until the owner deletes
+       them. To remove the App's access and delete the stored data:</p>
     <ul>
       <li>Google/YouTube: <a href="https://myaccount.google.com/connections">Google account
           → Security → Third-party connections</a>, then remove JARVIS.</li>
       <li>TikTok: in the TikTok app, Settings → Security → Manage app permissions.</li>
-      <li>Deleting the App's local token files also removes its access.</li>
+      <li>On the owner's computer, delete the App's local token files and saved statistics.</li>
     </ul>
 
     <h2>7. Children</h2>
